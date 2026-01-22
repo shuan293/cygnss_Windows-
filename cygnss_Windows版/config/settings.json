@@ -1,0 +1,40 @@
+{
+  "data_dirs": {
+    "cygnss": "./data/cygnss/",
+    "era5": "./data/era5/",
+    "output": "./data/output/"
+  },
+  "processing": {
+    "max_workers": 8,
+    "chunk_size": 10000,
+    "use_cython": true,
+    "use_multiprocessing": true,
+    "memory_limit_gb": 7.596050262451172,
+    "use_kdtree": true,
+    "use_async_io": true,
+    "memory_pool_size_gb": 4.0,
+    "cache_size": 256
+  },
+  "quality_control": {
+    "rcg_min": 3.0,
+    "max_records_per_file": 100000
+  },
+  "visualization": {
+    "dpi": 300,
+    "fig_size": [
+      12,
+      9
+    ],
+    "font_family": "SimHei"
+  },
+  "logging": {
+    "level": "INFO",
+    "max_file_size_mb": 10,
+    "backup_count": 5
+  },
+  "performance": {
+    "enable_profiling": false,
+    "log_performance_stats": true,
+    "auto_tune_workers": true
+  }
+}

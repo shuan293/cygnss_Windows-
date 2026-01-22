@@ -1,0 +1,48 @@
+2026-01-21 00:19:20 - cygnss_utils - INFO - 日志已配置: logs\app.log, 级别: INFO
+2026-01-21 00:19:20 - cygnss_utils - INFO - 配置文件已加载: config/settings.json
+2026-01-21 00:19:20 - cygnss_utils - INFO - 创建目录: .\data/cygnss
+2026-01-21 00:19:20 - cygnss_utils - INFO - 创建目录: .\data/era5
+2026-01-21 00:19:20 - cygnss_utils - INFO - 创建目录: .\data/output
+2026-01-21 00:19:20 - cygnss_utils - INFO - 创建目录: .\config
+2026-01-21 00:19:20 - cygnss_utils - INFO - 创建目录: .\logs
+2026-01-21 00:19:20 - cygnss_utils - INFO - 创建目录: .\docs
+2026-01-21 00:19:47 - cygnss_utils - INFO - 日志已配置: logs\app.log, 级别: INFO
+2026-01-21 00:19:47 - cygnss_utils - INFO - 配置文件已加载: config/settings.json
+2026-01-21 00:19:47 - cygnss_utils - INFO - 创建目录: .\data/cygnss
+2026-01-21 00:19:47 - cygnss_utils - INFO - 创建目录: .\data/era5
+2026-01-21 00:19:47 - cygnss_utils - INFO - 创建目录: .\data/output
+2026-01-21 00:19:47 - cygnss_utils - INFO - 创建目录: .\config
+2026-01-21 00:19:47 - cygnss_utils - INFO - 创建目录: .\logs
+2026-01-21 00:19:47 - cygnss_utils - INFO - 创建目录: .\docs
+2026-01-21 00:22:41 - cygnss_utils - INFO - 日志已配置: logs\app.log, 级别: INFO
+2026-01-21 00:22:41 - cygnss_utils - INFO - 配置文件已加载: config/settings.json
+2026-01-21 00:22:41 - cygnss_utils - INFO - 创建目录: .\data/cygnss
+2026-01-21 00:22:41 - cygnss_utils - INFO - 创建目录: .\data/era5
+2026-01-21 00:22:41 - cygnss_utils - INFO - 创建目录: .\data/output
+2026-01-21 00:22:41 - cygnss_utils - INFO - 创建目录: .\config
+2026-01-21 00:22:42 - cygnss_utils - INFO - 创建目录: .\logs
+2026-01-21 00:22:42 - cygnss_utils - INFO - 创建目录: .\docs
+2026-01-21 00:23:58 - cygnss_utils - INFO - 配置文件已加载: config/settings.json
+2026-01-21 00:23:58 - cygnss_utils - INFO - 创建目录: .\data/cygnss
+2026-01-21 00:23:58 - cygnss_utils - INFO - 创建目录: .\data/era5
+2026-01-21 00:23:58 - cygnss_utils - INFO - 创建目录: .\data/output
+2026-01-21 00:23:58 - cygnss_utils - INFO - 创建目录: .\config
+2026-01-21 00:23:58 - cygnss_utils - INFO - 创建目录: .\logs
+2026-01-21 00:23:58 - cygnss_utils - INFO - 创建目录: .\docs
+2026-01-21 00:23:58 - cygnss_utils - INFO - 磁盘空间检查通过: 可用 129.32GB
+2026-01-21 00:33:01 - cygnss_utils - INFO - 日志已配置: logs\app.log, 级别: INFO
+2026-01-21 00:33:01 - cygnss_utils - INFO - 配置文件已加载: config/settings.json
+2026-01-21 00:33:01 - cygnss_utils - INFO - 创建目录: .\data/cygnss
+2026-01-21 00:33:01 - cygnss_utils - INFO - 创建目录: .\data/era5
+2026-01-21 00:33:01 - cygnss_utils - INFO - 创建目录: .\data/output
+2026-01-21 00:33:01 - cygnss_utils - INFO - 创建目录: .\config
+2026-01-21 00:33:01 - cygnss_utils - INFO - 创建目录: .\logs
+2026-01-21 00:33:01 - cygnss_utils - INFO - 创建目录: .\docs
+2026-01-22 18:33:25 - cygnss_utils - INFO - 日志已配置: logs\app.log, 级别: INFO
+2026-01-22 18:33:25 - cygnss_utils - INFO - 配置文件已加载: config/settings.json
+2026-01-22 18:33:25 - cygnss_utils - INFO - 创建目录: .\data/cygnss
+2026-01-22 18:33:25 - cygnss_utils - INFO - 创建目录: .\data/era5
+2026-01-22 18:33:25 - cygnss_utils - INFO - 创建目录: .\data/output
+2026-01-22 18:33:25 - cygnss_utils - INFO - 创建目录: .\config
+2026-01-22 18:33:25 - cygnss_utils - INFO - 创建目录: .\logs
+2026-01-22 18:33:25 - cygnss_utils - INFO - 创建目录: .\docs
